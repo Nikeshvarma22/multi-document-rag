@@ -1,0 +1,117 @@
+[
+  {
+    "company_name": "TechNova AI",
+    "industry": "Artificial Intelligence",
+    "founded": 2021,
+    "headquarters": "Bangalore, India",
+    "employees": 250,
+    "funding_stage": "Series B",
+    "total_funding_usd": 45000000,
+    "description": "TechNova AI builds enterprise RAG solutions for healthcare and legal industries. Their flagship product, DocuMind, processes over 10 million documents daily for Fortune 500 clients. They use a proprietary chunking algorithm that achieves 94% retrieval accuracy.",
+    "tech_stack": [
+      "Python",
+      "LangChain",
+      "Pinecone",
+      "FastAPI",
+      "AWS"
+    ],
+    "key_products": [
+      "DocuMind",
+      "LegalRAG",
+      "MedQuery"
+    ],
+    "revenue_2024": "INR 120 Crore"
+  },
+  {
+    "company_name": "DataBridge Solutions",
+    "industry": "Data Analytics",
+    "founded": 2019,
+    "headquarters": "Hyderabad, India",
+    "employees": 180,
+    "funding_stage": "Series A",
+    "total_funding_usd": 15000000,
+    "description": "DataBridge Solutions specializes in real-time data pipeline orchestration. Their platform connects SQL databases, streaming APIs, and data lakes into unified query interfaces. Used by 50+ Indian enterprises for business intelligence.",
+    "tech_stack": [
+      "Spark",
+      "Kafka",
+      "PostgreSQL",
+      "dbt",
+      "Snowflake"
+    ],
+    "key_products": [
+      "StreamSync",
+      "QueryHub",
+      "DataLens"
+    ],
+    "revenue_2024": "INR 45 Crore"
+  },
+  {
+    "company_name": "CloudMinds Technologies",
+    "industry": "Cloud Infrastructure",
+    "founded": 2020,
+    "headquarters": "Pune, India",
+    "employees": 320,
+    "funding_stage": "Series C",
+    "total_funding_usd": 80000000,
+    "description": "CloudMinds provides GPU cloud infrastructure optimized for AI workloads. They operate 3 data centers across India and offer managed Kubernetes clusters with auto-scaling for ML training jobs. Their pricing is 40% lower than AWS for GPU instances.",
+    "tech_stack": [
+      "Kubernetes",
+      "Terraform",
+      "Go",
+      "NVIDIA CUDA",
+      "Docker"
+    ],
+    "key_products": [
+      "GPUCloud",
+      "TrainScale",
+      "InferenceEdge"
+    ],
+    "revenue_2024": "INR 200 Crore"
+  },
+  {
+    "company_name": "LangFlow Labs",
+    "industry": "Developer Tools",
+    "founded": 2023,
+    "headquarters": "Delhi NCR, India",
+    "employees": 45,
+    "funding_stage": "Seed",
+    "total_funding_usd": 3000000,
+    "description": "LangFlow Labs builds open-source tools for LLM application development. Their visual workflow builder lets developers create complex RAG pipelines, agent chains, and evaluation frameworks without writing boilerplate code. 15K GitHub stars.",
+    "tech_stack": [
+      "TypeScript",
+      "React",
+      "Python",
+      "LangChain",
+      "ChromaDB"
+    ],
+    "key_products": [
+      "FlowBuilder",
+      "EvalKit",
+      "PromptStudio"
+    ],
+    "revenue_2024": "INR 5 Crore"
+  },
+  {
+    "company_name": "SecureAI Systems",
+    "industry": "AI Security",
+    "founded": 2022,
+    "headquarters": "Mumbai, India",
+    "employees": 90,
+    "funding_stage": "Series A",
+    "total_funding_usd": 22000000,
+    "description": "SecureAI Systems provides guardrails and safety layers for production LLM deployments. Their product detects prompt injection, data leakage, and hallucinations in real-time. Deployed by 3 major Indian banks and 2 government agencies.",
+    "tech_stack": [
+      "Python",
+      "Rust",
+      "FastAPI",
+      "Redis",
+      "Prometheus"
+    ],
+    "key_products": [
+      "GuardRail",
+      "HallucinationDetector",
+      "PromptShield"
+    ],
+    "revenue_2024": "INR 35 Crore"
+  }
+]

@@ -1,0 +1,3 @@
+AI Engineering Guide
+
+Install reportlab to generate PDF: pip install reportlab

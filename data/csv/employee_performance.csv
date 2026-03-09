@@ -1,0 +1,13 @@
+emp_id,name,department,role,salary,performance_score,years_experience,projects_completed,quarter
+1,Ananya Sharma,Engineering,Senior Developer,1200000,4.5,6,12,Q3-2024
+2,Rahul Verma,Engineering,Junior Developer,600000,3.8,2,5,Q3-2024
+3,Priya Patel,Marketing,Marketing Manager,950000,4.2,5,8,Q3-2024
+4,Vikram Singh,Sales,Sales Lead,850000,4.7,4,15,Q3-2024
+5,Sneha Gupta,Engineering,Tech Lead,1500000,4.8,8,20,Q3-2024
+6,Arjun Reddy,Marketing,Content Writer,500000,3.5,1,4,Q3-2024
+7,Kavitha Nair,HR,HR Manager,900000,4.0,7,6,Q3-2024
+8,Deepak Kumar,Sales,Sales Executive,550000,4.1,3,10,Q3-2024
+9,Meera Joshi,Engineering,DevOps Engineer,1100000,4.3,5,9,Q3-2024
+10,Amit Tiwari,Finance,Financial Analyst,800000,3.9,4,7,Q3-2024
+11,Ritu Agarwal,Engineering,ML Engineer,1400000,4.6,6,11,Q3-2024
+12,Sanjay Mishra,Sales,Regional Manager,1100000,4.4,9,18,Q3-2024
